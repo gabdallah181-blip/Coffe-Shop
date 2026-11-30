@@ -228,7 +228,10 @@ function drawSearchResult(result) {
                 <div class="product-info">
                     <div class="info">
                         <p>${item.title}</p>
-                        <p>${item.price}</p>
+                        <p>
+                            <span>${item.price}</span>
+                            <span>LE</span>
+                        </p>
                     </div>
 
                     <div class="add-product">
