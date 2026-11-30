@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffe Shop </title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <ul class="coffee">
+                <img src="images/logo.png" style="width: 1px; height: 1px;" alt="">
+                <span>COFFE</span>
+            </ul>
+            <nav>
+                <ul class="acount">
+                    <li><a class="login"  href="login.html">Login</a></li>
+                    <li><a class="register" href="register.html">Register</a></li>
+                </ul>
+                <ul id="user-info">
+                    <li>Hello,<a href="" id="user"></a></li>
+                    <li id="shopping-cart">
+                        <a class="fav-items" href="FavoriteItems.html">
+                            Favorite<i class="fa-solid fa-heart"></i>
+                        </a>
+                        <i class="cart fa-solid fa-cart-shopping"></i>
+                        <span class="count"></span>
+                        <div id="carts-products">
+                            <a href="cartsproducts.html">View all products</a>
+                            <div></div>
+                        </div>
+                    </li>
+                    <li><a id="logout" href="login.html">LogOut</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+    </header>
+    <section>
+        <div class="container">
+            <div class="section-head">
+                <select id="searchType">
+                    <option value="name">Search by Product Name</option>
+                    <option value="price">Search by Price</option>
+                </select>
+                <div class="search">
+                    <input type="text" placeholder="Search..." id="searchInput" autofocus>
+                    <i class="fa-solid fa-magnifying-glass i-search"></i>
+                </div>
+                <!-- <div class="up"> -->
+                    <i class="fa-solid fa-angles-up up"></i>
+                <!-- </div> -->
+            </div>
+            <div class="products">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy;2026 Coffee Shop. All Rights Reserved.</p>
+            <div class="icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+
+
+    
+    <script src="js/script.js"></script>
+</body>
+
+</html>
